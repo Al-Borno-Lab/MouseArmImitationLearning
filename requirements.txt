@@ -2,7 +2,8 @@ gymnasium==1.2.3
 mujoco==3.5.0
 numpy==2.2.6
 PyYAML==6.0.3
-scipy==1.15.3
+scipy==1.15.3; sys_platform != "darwin"
+scipy==1.14.1; sys_platform == "darwin"  # 1.15.3 wheel fails to load on recent macOS (see macos/README.md)
 skrl==2.1.0
 torch==2.10.0
 tqdm==4.67.3

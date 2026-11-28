@@ -1,0 +1,4 @@
+# local environment made by macos/setup_mac.sh
+.venv/
+.tools/
+.cache/

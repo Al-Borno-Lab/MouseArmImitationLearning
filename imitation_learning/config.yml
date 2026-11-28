@@ -41,7 +41,7 @@ algorithm:
 training:
   timesteps: 1500000
   num_envs: 16
-  checkpoint_interval: 10000
+  checkpoint_interval: 10
   rollout_length: 880
 testing:
   step_delay: 0.1

@@ -36,6 +36,8 @@ The neural data available for comparison in this here is in the form of neural s
 # Setup
 This project was created and tested on linux (specifically ubuntu), and while it might work on other systems, is not guaranteed. It is highly recommended to use a machine with a CUDA enabled device for improved training speeds.
 
+For macOS (Apple Silicon, CPU only), see [macos/README.md](macos/README.md).
+
 ### Miniconda Installation (if not done so already)
 1. Download Miniconda
     ~~~
